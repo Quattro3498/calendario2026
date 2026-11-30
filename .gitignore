@@ -1,0 +1,17 @@
+# dipendenze e build
+node_modules/
+.next/
+out/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# varie
+.DS_Store
+npm-debug.log*
+.env*.local
+.claude/settings.local.json
+
+# configurazione locale di Claude Code
+.claude/
